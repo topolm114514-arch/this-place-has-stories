@@ -1,0 +1,1664 @@
+[
+ {
+  "name": "伪满放送局旧址",
+  "type": "候选",
+  "story": "1945年8月15日，这里转播了日本天皇的停战录音，随后停播。网传地下一层，探访者发现有三层；屋顶还有一层用途不明的铅板。《雪迷宫》在此取景。",
+  "access": "只看外观",
+  "verify": "现为联通、吉视传媒办公楼；铅板用途只是猜测",
+  "address": "人民大街2599号",
+  "level": "市保",
+  "layers": [
+   "历史",
+   "文学影视",
+   "建筑",
+   "民间与流行"
+  ],
+  "search": [
+   "伪满洲电信电话株式会社旧址",
+   "满洲电信电话株式会社旧址",
+   "伪满放送局旧址"
+  ],
+  "sources": [
+   "https://culture.cnjiwang.com/gxt/202504/3937904.html",
+   "https://m.thepaper.cn/newsDetail_forward_2463883"
+  ],
+  "score": {
+   "lively": 54,
+   "photo": null,
+   "story": 100,
+   "source": "估计"
+  },
+  "amap": {
+   "marked": true,
+   "name": "伪满洲电信电话株式会社旧址",
+   "loc": "125.321881,43.886969",
+   "rating": "4.1",
+   "open": "1月至5月,10月至12月 周一至周日 08:30-16:30；6月至9月 周一至周日 08:30-17:30",
+   "info": 60,
+   "scenic": 47,
+   "dev": 54,
+   "biz_per_km2": 658
+  },
+  "profile": {
+   "local_pct": 84.2,
+   "outside_pct": 15.8,
+   "devices": 427432,
+   "radius": 500,
+   "period": "20261207-20261213"
+  }
+ },
+ {
+  "name": "长春道台府",
+  "type": "候选",
+  "story": "1932年3月9日，溥仪在这里就任伪满执政，住了26天后搬走。它因长春开埠而建，也是中国人在长春最早用上电灯、电话和暖气的地方。",
+  "access": "未确认",
+  "verify": "资料里开放状态前后不一：2014年关闭，后为展览馆",
+  "address": "亚泰大街669号",
+  "level": "国保",
+  "layers": [
+   "历史",
+   "交通地理",
+   "建筑",
+   "名人"
+  ],
+  "search": [
+   "长春道台府",
+   "吉长道尹公署旧址",
+   "道台衙门"
+  ],
+  "sources": [
+   "https://www.chinanews.com.cn/sh/2014/04-03/6027022.shtml",
+   "https://m.sohu.com/a/311478115_100229995/"
+  ],
+  "score": {
+   "lively": 48,
+   "photo": null,
+   "story": 100,
+   "source": "估计"
+  },
+  "amap": {
+   "marked": true,
+   "name": "吉长道尹公署旧址",
+   "loc": "125.339677,43.902383",
+   "rating": "3.7",
+   "open": null,
+   "info": 60,
+   "scenic": 37,
+   "dev": 48,
+   "biz_per_km2": 553
+  },
+  "profile": {
+   "local_pct": 88.2,
+   "outside_pct": 11.8,
+   "devices": 363510,
+   "radius": 500,
+   "period": "20261207-20261213"
+  }
+ },
+ {
+  "name": "朝日座（儿童电影院）旧址",
+  "type": "候选",
+  "story": "1934年日本商人建的影院，后来叫金城电影院，1953年成了儿童电影院，宋庆龄为它题过词。1986年重建，如今只剩故事。",
+  "access": "未确认",
+  "verify": "原建筑已不存，现为商业用途（2020年资料）",
+  "address": "大马路与上海路交会西南角",
+  "level": "无",
+  "layers": [
+   "历史",
+   "文学影视",
+   "名人",
+   "民间与流行"
+  ],
+  "search": [
+   "长春儿童电影院",
+   "儿童电影院 大马路"
+  ],
+  "sources": [
+   "https://culture.cnjiwang.com/ccws/202001/3038166.html"
+  ],
+  "score": {
+   "lively": 18,
+   "photo": null,
+   "story": 100,
+   "source": "估计"
+  },
+  "amap": {
+   "marked": false,
+   "name": null,
+   "loc": "125.337932,43.902490",
+   "rating": null,
+   "open": null,
+   "info": 0,
+   "scenic": 36,
+   "dev": 18,
+   "biz_per_km2": 780
+  },
+  "profile": {
+   "local_pct": 88.2,
+   "outside_pct": 11.8,
+   "devices": 390056,
+   "radius": 500,
+   "period": "20261207-20261213"
+  }
+ },
+ {
+  "name": "胜利公园（原儿玉公园）",
+  "type": "候选",
+  "story": "公园曾立着日军将领儿玉源太郎的铜像，日本投降后被推倒，1970年原址立起毛主席像。管理处门口还摆着1910年的满铁界桩和金代墓葬石兽。",
+  "access": "可入内（时间待核实）",
+  "verify": "界桩、石兽是2018年所见，需确认还在不在",
+  "address": "人民大街北段",
+  "level": "未查到",
+  "layers": [
+   "历史",
+   "交通地理",
+   "名人"
+  ],
+  "search": [
+   "胜利公园"
+  ],
+  "sources": [
+   "https://m.thepaper.cn/newsDetail_forward_2463883"
+  ],
+  "score": {
+   "lively": 72,
+   "photo": null,
+   "story": 75,
+   "source": "估计"
+  },
+  "amap": {
+   "marked": true,
+   "name": "长春市胜利公园",
+   "loc": "125.319895,43.900013",
+   "rating": "4.7",
+   "open": "周一至周日 00:00-24:00",
+   "info": 93,
+   "scenic": 51,
+   "dev": 72,
+   "biz_per_km2": 112
+  },
+  "profile": {
+   "local_pct": 81.9,
+   "outside_pct": 18.1,
+   "devices": 266614,
+   "radius": 500,
+   "period": "20261207-20261213"
+  }
+ },
+ {
+  "name": "方华烈士碑",
+  "type": "候选",
+  "story": "原是1931年日本海军的忠魂碑，1949年改为纪念方华烈士。文革中被毁，1980年代重建。",
+  "access": "可入内（时间待核实）",
+  "verify": "方华生平需补权威来源",
+  "address": "胜利公园内",
+  "level": "未查到",
+  "layers": [
+   "历史",
+   "名人"
+  ],
+  "search": [
+   "方华烈士纪念碑",
+   "方华烈士碑"
+  ],
+  "sources": [
+   "https://m.thepaper.cn/newsDetail_forward_2463883"
+  ],
+  "score": {
+   "lively": 62,
+   "photo": null,
+   "story": 50,
+   "source": "估计"
+  },
+  "amap": {
+   "marked": true,
+   "name": "长春市胜利公园-方华烈士纪念碑",
+   "loc": "125.316160,43.898810",
+   "rating": "3.8",
+   "open": "周一至周日 00:00-24:00",
+   "info": 80,
+   "scenic": 43,
+   "dev": 62,
+   "biz_per_km2": 134
+  },
+  "profile": {
+   "local_pct": 87.5,
+   "outside_pct": 12.5,
+   "devices": 145466,
+   "radius": 500,
+   "period": "20261207-20261213"
+  }
+ },
+ {
+  "name": "国防会馆旧址",
+  "type": "候选",
+  "story": "伪满“国防妇人会”的办公地。2018年有探访者发现挂牌写的是关东军宪兵队，并对此存疑。",
+  "access": "只看外观",
+  "verify": "挂牌与用途说法不一；年代有1937、1938两说",
+  "address": "人民大街1199号",
+  "level": "市保",
+  "layers": [
+   "历史",
+   "民间与流行"
+  ],
+  "search": [
+   "国防会馆旧址",
+   "伪满国防会馆旧址"
+  ],
+  "sources": [
+   "https://m.thepaper.cn/newsDetail_forward_2463883",
+   "http://www.tcmap.com.cn/view/wenwu/gi4w3054_list.html"
+  ],
+  "score": {
+   "lively": 64,
+   "photo": null,
+   "story": 50,
+   "source": "估计"
+  },
+  "amap": {
+   "marked": true,
+   "name": "长春市胜利公园-国防会馆旧址",
+   "loc": "125.323656,43.898307",
+   "rating": "4.0",
+   "open": "00:00-24:00, 具体开放时间以现场公示为准",
+   "info": 80,
+   "scenic": 48,
+   "dev": 64,
+   "biz_per_km2": 66
+  },
+  "profile": {
+   "local_pct": 82.5,
+   "outside_pct": 17.5,
+   "devices": 297197,
+   "radius": 500,
+   "period": "20261207-20261213"
+  }
+ },
+ {
+  "name": "大和旅馆旧址（春谊宾馆）",
+  "type": "候选",
+  "story": "日本人在东北开的第一家大和旅馆，1907年动工，为了向欧美展示实力，用了当时流行的新艺术风格。老百姓叫它“小白楼”或“汉奸楼”。",
+  "access": "可入内（时间待核实）",
+  "verify": "确认宾馆是否营业、大堂能否参观",
+  "address": "人民大街北端",
+  "level": "待核实",
+  "layers": [
+   "历史",
+   "建筑",
+   "民间与流行"
+  ],
+  "search": [
+   "春谊宾馆",
+   "大和旅馆旧址"
+  ],
+  "sources": [
+   "https://m.163.com/dy/article/ELSSVJ1M05356WPJ.html",
+   "https://m.thepaper.cn/newsDetail_forward_2463883"
+  ],
+  "score": {
+   "lively": 51,
+   "photo": null,
+   "story": 75,
+   "source": "估计"
+  },
+  "amap": {
+   "marked": true,
+   "name": "长春春谊宾馆(长春火车站店)",
+   "loc": "125.325276,43.907582",
+   "rating": "4.7",
+   "open": null,
+   "info": 67,
+   "scenic": 35,
+   "dev": 51,
+   "biz_per_km2": 450
+  },
+  "profile": {
+   "local_pct": 57.5,
+   "outside_pct": 42.5,
+   "devices": 714205,
+   "radius": 500,
+   "period": "20261207-20261213"
+  }
+ },
+ {
+  "name": "明治生命保险／菊地组旧址",
+  "type": "候选",
+  "story": "人民大街边每天有人路过的老楼，是日本商业资本进入满铁附属地的遗存，也是欧美现代建筑样式传入的样本。",
+  "access": "只看外观",
+  "verify": "目前沿街用途",
+  "address": "人民大街566—582号",
+  "level": "历史建筑",
+  "layers": [
+   "历史",
+   "建筑"
+  ],
+  "search": [
+   "明治生命保险株式会社旧址",
+   "菊地组旧址"
+  ],
+  "sources": [
+   "http://www.163.com/dy/article/LC3OMSLD05149AGP.html"
+  ],
+  "score": {
+   "lively": 23,
+   "photo": null,
+   "story": 50,
+   "source": "估计"
+  },
+  "amap": {
+   "marked": false,
+   "name": null,
+   "loc": "125.324259,43.903690",
+   "rating": null,
+   "open": null,
+   "info": 0,
+   "scenic": 45,
+   "dev": 23,
+   "biz_per_km2": 157
+  },
+  "profile": {
+   "local_pct": 80.8,
+   "outside_pct": 19.2,
+   "devices": 380118,
+   "radius": 500,
+   "period": "20261207-20261213"
+  }
+ },
+ {
+  "name": "沙俄领事馆旧址",
+  "type": "候选",
+  "story": "圆塔楼加尖顶，曾是沙俄设在长春的领事馆，见证列强在中东铁路上的争夺，后来做过伪满最高法院和警察署。1983年失火，2010年修复。",
+  "access": "可入内（时间待核实）",
+  "verify": "现为陈列馆，开放时间需核实",
+  "address": "长通路12-16号",
+  "level": "国保",
+  "layers": [
+   "历史",
+   "交通地理",
+   "建筑"
+  ],
+  "search": [
+   "长春沙俄领事馆旧址陈列馆",
+   "沙俄领事馆旧址"
+  ],
+  "sources": [
+   "https://m.thepaper.cn/newsDetail_forward_30943057",
+   "https://m.thepaper.cn/newsDetail_forward_2463883"
+  ],
+  "score": {
+   "lively": 51,
+   "photo": null,
+   "story": 75,
+   "source": "估计"
+  },
+  "amap": {
+   "marked": true,
+   "name": "沙俄领事馆旧址",
+   "loc": "125.348117,43.900169",
+   "rating": "4.5",
+   "open": "周二至周日:夏季周二至周日:09:00-17:00(16:30停止入馆),冬季09:00-16:30(16:00停止入馆)国家法定节假日除外",
+   "info": 60,
+   "scenic": 42,
+   "dev": 51,
+   "biz_per_km2": 478
+  },
+  "profile": {
+   "local_pct": 87.0,
+   "outside_pct": 13.0,
+   "devices": 342632,
+   "radius": 500,
+   "period": "20261207-20261213"
+  }
+ },
+ {
+  "name": "宽城子站旧址",
+  "type": "候选",
+  "story": "长春最早的火车站，1898年俄国人所建。日俄战争后这里成了两国势力的分界，俄国还花钱买下半座车站的所有权。站房已经不在。",
+  "access": "未确认",
+  "verify": "位于机车厂内，很可能进不去",
+  "address": "长春站以北，长春机车厂内",
+  "level": "待核实",
+  "layers": [
+   "历史",
+   "交通地理"
+  ],
+  "search": [
+   "宽城子火车站旧址",
+   "宽城子站"
+  ],
+  "sources": [
+   "https://m.thepaper.cn/newsDetail_forward_2463883"
+  ],
+  "score": {
+   "lively": 5,
+   "photo": null,
+   "story": 50,
+   "source": "估计"
+  },
+  "amap": {
+   "marked": false,
+   "name": null,
+   "loc": "125.317302,43.925198",
+   "rating": null,
+   "open": null,
+   "info": 0,
+   "scenic": 9,
+   "dev": 5,
+   "biz_per_km2": 77
+  },
+  "loc_precision": "大致",
+  "photos": [
+   {
+    "file": "photos/kcz_platform.jpg",
+    "credit": "日本旧明信片，1945 年前，公共领域，来自维基共享资源",
+    "year": 1945,
+    "kind": "老照片",
+    "page": "https://commons.wikimedia.org/wiki/File:Kuanchengzi_station.jpg",
+    "alt": "站台、站牌和蒸汽机车"
+   },
+   {
+    "file": "photos/kcz_tracks.jpg",
+    "credit": "日本旧明信片，1945 年前，公共领域，来自维基共享资源",
+    "year": 1945,
+    "kind": "老照片",
+    "page": "https://commons.wikimedia.org/wiki/File:Kuanchengzi_Station_and_tracks.jpg",
+    "alt": "站房和铁轨"
+   }
+  ],
+  "profile": {
+   "local_pct": 90.0,
+   "outside_pct": 10.0,
+   "devices": 212838,
+   "radius": 500,
+   "period": "20261207-20261213"
+  }
+ },
+ {
+  "name": "宽城子沙俄将校营旧址",
+  "type": "候选",
+  "story": "1899年起建的俄国军官营房，却长年埋在民宅和违建里。",
+  "access": "只看外观",
+  "verify": "违建清理后的现状要到现场看",
+  "address": "一匡街7-1号附近",
+  "level": "国保",
+  "layers": [
+   "历史",
+   "交通地理",
+   "建筑"
+  ],
+  "search": [
+   "沙俄将校营旧址",
+   "宽城子火车站沙俄将校营旧址"
+  ],
+  "sources": [
+   "https://zh.wikipedia.org/zh-cn/%E5%AE%BD%E5%9F%8E%E5%8C%BA%E5%90%84%E7%BA%A7%E6%96%87%E7%89%A9%E4%BF%9D%E6%8A%A4%E5%8D%95%E4%BD%8D%E5%88%97%E8%A1%A8",
+   "https://www.douban.com/note/741728050/"
+  ],
+  "score": {
+   "lively": 25,
+   "photo": null,
+   "story": 75,
+   "source": "估计"
+  },
+  "amap": {
+   "marked": true,
+   "name": "沙俄将校营旧址",
+   "loc": "125.320407,43.925487",
+   "rating": "3.5",
+   "open": null,
+   "info": 40,
+   "scenic": 9,
+   "dev": 25,
+   "biz_per_km2": 289
+  },
+  "profile": {
+   "local_pct": 89.6,
+   "outside_pct": 10.4,
+   "devices": 238993,
+   "radius": 500,
+   "period": "20261207-20261213"
+  }
+ },
+ {
+  "name": "沙俄兵营旧址",
+  "type": "候选",
+  "story": "俄国护路军的兵营，撤军后改成学校。附近校墙上有一幅《还我河山》壁画，画的是列强侵占中国。",
+  "access": "只看外观",
+  "verify": "壁画年代有1929、1985两说，不能直接写",
+  "address": "长盛街87号",
+  "level": "国保",
+  "layers": [
+   "历史",
+   "交通地理",
+   "民间与流行"
+  ],
+  "search": [
+   "沙俄兵营旧址",
+   "长盛街小学"
+  ],
+  "sources": [
+   "https://m.thepaper.cn/newsDetail_forward_2463883",
+   "https://www.sixthtone.com/news/1003607"
+  ],
+  "score": {
+   "lively": 35,
+   "photo": null,
+   "story": 75,
+   "source": "估计"
+  },
+  "amap": {
+   "marked": true,
+   "name": "沙俄兵营旧址",
+   "loc": "125.318679,43.926201",
+   "rating": "3.4",
+   "open": "周一至周日 00:00-24:00",
+   "info": 60,
+   "scenic": 9,
+   "dev": 35,
+   "biz_per_km2": 177
+  },
+  "photos": [
+   {
+    "file": "photos/barracks.jpg",
+    "credit": "摄影：wanghongliu，CC BY-SA 3.0，来自维基共享资源，有裁剪，并遮挡了车牌",
+    "year": 2011,
+    "kind": "现状",
+    "page": "https://commons.wikimedia.org/wiki/Special:Redirect/page/53703545",
+    "alt": "老营房和石碑"
+   }
+  ],
+  "profile": {
+   "local_pct": 89.8,
+   "outside_pct": 10.2,
+   "devices": 228892,
+   "radius": 500,
+   "period": "20261207-20261213"
+  }
+ },
+ {
+  "name": "宽城子火车站俱乐部旧址",
+  "type": "候选",
+  "story": "俄国铁路附属地里规模最大的公共建筑，尖顶角楼还在，如今是一家医院。建成年份有两说：1903年或1927年。",
+  "access": "只看外观",
+  "verify": "建成年份两说并列；医院仍在使用",
+  "address": "凯旋路1717号",
+  "level": "国保",
+  "layers": [
+   "历史",
+   "交通地理",
+   "建筑"
+  ],
+  "search": [
+   "宽城子火车站俱乐部旧址",
+   "宽城子沙俄火车站俱乐部旧址"
+  ],
+  "sources": [
+   "https://www.163.com/dy/article/KTP2PP9U05218VUU.html",
+   "https://m.thepaper.cn/newsDetail_forward_2463883"
+  ],
+  "score": {
+   "lively": 23,
+   "photo": null,
+   "story": 75,
+   "source": "估计"
+  },
+  "amap": {
+   "marked": true,
+   "name": "宽城子沙俄火车站俱乐部旧址",
+   "loc": "125.316761,43.926647",
+   "rating": "3.8",
+   "open": null,
+   "info": 40,
+   "scenic": 7,
+   "dev": 23,
+   "biz_per_km2": 108
+  },
+  "photos": [
+   {
+    "file": "photos/club_front.jpg",
+    "credit": "摄影：wanghongliu，CC BY-SA 3.0，来自维基共享资源，有裁剪",
+    "year": 2011,
+    "kind": "现状",
+    "page": "https://commons.wikimedia.org/wiki/File:Railway_Station_in_Changchun_in_2011.jpg",
+    "alt": "正面"
+   },
+   {
+    "file": "photos/club_side.jpg",
+    "credit": "摄影：wanghongliu，CC BY-SA 3.0，来自维基共享资源，有裁剪",
+    "year": 2011,
+    "kind": "现状",
+    "page": "https://commons.wikimedia.org/wiki/Special:Redirect/page/53703490",
+    "alt": "侧面，可见尖塔"
+   },
+   {
+    "file": "photos/club_gate.jpg",
+    "credit": "摄影：wanghongliu，CC BY-SA 3.0，来自维基共享资源，有裁剪",
+    "year": 2011,
+    "kind": "现状",
+    "page": "https://commons.wikimedia.org/wiki/Special:Redirect/page/53703451",
+    "alt": "从入口看，就在普通街道旁"
+   }
+  ],
+  "profile": {
+   "local_pct": 91.4,
+   "outside_pct": 8.6,
+   "devices": 136212,
+   "radius": 500,
+   "period": "20261207-20261213"
+  }
+ },
+ {
+  "name": "二道沟俄式老房子",
+  "type": "候选",
+  "story": "巷子里约三排俄式住宅，木装饰和外墙砖饰还在。2018年时有人住，也有人拿来堆废品。",
+  "access": "只看外观",
+  "verify": "有居民居住，勿打扰；可能已拆改",
+  "address": "宽城区二道沟一带",
+  "level": "待核实",
+  "layers": [
+   "交通地理",
+   "建筑"
+  ],
+  "search": [
+   "中东铁路职工住宅旧址",
+   "二道沟"
+  ],
+  "sources": [
+   "https://m.thepaper.cn/newsDetail_forward_2463883",
+   "https://m.thepaper.cn/newsDetail_forward_4869817"
+  ],
+  "score": {
+   "lively": 6,
+   "photo": null,
+   "story": 50,
+   "source": "估计"
+  },
+  "amap": {
+   "marked": false,
+   "name": null,
+   "loc": "125.322049,43.928105",
+   "rating": null,
+   "open": null,
+   "info": 0,
+   "scenic": 11,
+   "dev": 6,
+   "biz_per_km2": 1308
+  },
+  "profile": {
+   "local_pct": 90.4,
+   "outside_pct": 9.6,
+   "devices": 230990,
+   "radius": 500,
+   "period": "20261207-20261213"
+  }
+ },
+ {
+  "name": "二道沟邮局地下党旧址",
+  "type": "候选",
+  "story": "1926年，长春第一个党支部以这个邮局通讯站和一所师范学校的通讯站为基础成立，负责接送去苏联和北满的党员。",
+  "access": "只看外观",
+  "verify": "现为民宅；支部机关设在省立二师，不在这里",
+  "address": "一心街12-2号",
+  "level": "市保",
+  "layers": [
+   "历史",
+   "交通地理",
+   "名人"
+  ],
+  "search": [
+   "二道沟邮局旧址",
+   "二道沟邮局中共地下党活动旧址"
+  ],
+  "sources": [
+   "https://m.thepaper.cn/baijiahao_12661071",
+   "http://www.tcmap.com.cn/scene/4/changchunshidiqipishijiwenwubaohudanwei.html"
+  ],
+  "score": {
+   "lively": 6,
+   "photo": null,
+   "story": 75,
+   "source": "估计"
+  },
+  "amap": {
+   "marked": false,
+   "name": null,
+   "loc": "125.319840,43.927610",
+   "rating": null,
+   "open": null,
+   "info": 0,
+   "scenic": 11,
+   "dev": 6,
+   "biz_per_km2": 1028
+  },
+  "profile": {
+   "local_pct": 90.1,
+   "outside_pct": 9.9,
+   "devices": 205629,
+   "radius": 500,
+   "period": "20261207-20261213"
+  }
+ },
+ {
+  "name": "亚乔辛制粉厂旧址（大红楼）",
+  "type": "候选",
+  "story": "1903年开的面粉厂，长春第一座全红砖建筑，也是这座城市步入工业时代的起点。",
+  "access": "未确认",
+  "verify": "在机车厂院内，可能进不去",
+  "address": "凯旋路长春机车厂院内",
+  "level": "市保",
+  "layers": [
+   "历史",
+   "建筑",
+   "民间与流行"
+  ],
+  "search": [
+   "亚乔辛制粉厂旧址",
+   "亚乔辛火磨"
+  ],
+  "sources": [
+   "http://jlrbszb.dajilin.com/pc/paper/c/202306/08/content_31368.html",
+   "https://zh.wikipedia.org/zh-cn/%E5%AE%BD%E5%9F%8E%E5%8C%BA%E5%90%84%E7%BA%A7%E6%96%87%E7%89%A9%E4%BF%9D%E6%8A%A4%E5%8D%95%E4%BD%8D%E5%88%97%E8%A1%A8"
+  ],
+  "score": {
+   "lively": 5,
+   "photo": null,
+   "story": 75,
+   "source": "估计"
+  },
+  "amap": {
+   "marked": false,
+   "name": null,
+   "loc": "125.317302,43.925198",
+   "rating": null,
+   "open": null,
+   "info": 0,
+   "scenic": 9,
+   "dev": 5,
+   "biz_per_km2": 77
+  },
+  "loc_precision": "大致",
+  "profile": {
+   "local_pct": 90.0,
+   "outside_pct": 10.0,
+   "devices": 212838,
+   "radius": 500,
+   "period": "20261207-20261213"
+  }
+ },
+ {
+  "name": "西广场水塔",
+  "type": "候选",
+  "story": "一处广场、两代水塔：1912年的钢架塔给满铁附属地供水，1930年代又在旁边建了混凝土塔。",
+  "access": "只看外观",
+  "verify": "年代有1932、1933两说；确认两塔是否都在",
+  "address": "西广场",
+  "level": "市保",
+  "layers": [
+   "交通地理",
+   "建筑"
+  ],
+  "search": [
+   "西广场水塔",
+   "敷岛通给水塔"
+  ],
+  "sources": [
+   "https://m.thepaper.cn/newsDetail_forward_2463883",
+   "https://zh.wikipedia.org/zh-cn/%E5%AE%BD%E5%9F%8E%E5%8C%BA%E5%90%84%E7%BA%A7%E6%96%87%E7%89%A9%E4%BF%9D%E6%8A%A4%E5%8D%95%E4%BD%8D%E5%88%97%E8%A1%A8"
+  ],
+  "score": {
+   "lively": 52,
+   "photo": null,
+   "story": 50,
+   "source": "估计"
+  },
+  "amap": {
+   "marked": true,
+   "name": "西广场水塔(东南)",
+   "loc": "125.319445,43.903771",
+   "rating": "3.6",
+   "open": "00:00-24:00, 具体开放时间以现场公示为准",
+   "info": 60,
+   "scenic": 43,
+   "dev": 52,
+   "biz_per_km2": 486
+  },
+  "profile": {
+   "local_pct": 84.4,
+   "outside_pct": 15.6,
+   "devices": 266957,
+   "radius": 500,
+   "period": "20261207-20261213"
+  }
+ },
+ {
+  "name": "铁路俱乐部旧址（铁路文化宫）",
+  "type": "候选",
+  "story": "满铁职工的俱乐部，当年有剧场、台球厅、武道场和弓道场。后来是铁路文化宫，不少长春孩子在这里学过舞蹈。",
+  "access": "未确认",
+  "verify": "满铁社员俱乐部与“伪满铁路俱乐部”是否同一处",
+  "address": "汉口大街562号",
+  "level": "市保",
+  "layers": [
+   "历史",
+   "交通地理",
+   "民间与流行"
+  ],
+  "search": [
+   "长春铁路文化宫",
+   "伪满铁路俱乐部旧址"
+  ],
+  "sources": [
+   "https://www.thepaper.cn/newsDetail_forward_9504417",
+   "https://zh.wikipedia.org/zh-cn/%E5%AE%BD%E5%9F%8E%E5%8C%BA%E5%90%84%E7%BA%A7%E6%96%87%E7%89%A9%E4%BF%9D%E6%8A%A4%E5%8D%95%E4%BD%8D%E5%88%97%E8%A1%A8"
+  ],
+  "score": {
+   "lively": 54,
+   "photo": null,
+   "story": 75,
+   "source": "估计"
+  },
+  "amap": {
+   "marked": true,
+   "name": "长春铁路文化宫",
+   "loc": "125.319819,43.905095",
+   "rating": null,
+   "open": "周一至周日 09:00-17:00",
+   "info": 67,
+   "scenic": 40,
+   "dev": 54,
+   "biz_per_km2": 765
+  },
+  "profile": {
+   "local_pct": 79.9,
+   "outside_pct": 20.1,
+   "devices": 331197,
+   "radius": 500,
+   "period": "20261207-20261213"
+  }
+ },
+ {
+  "name": "横滨正金银行旧址",
+  "type": "候选",
+  "story": "日本银行的爱奥尼柱大楼，1945年停业。1958年起成了长春杂技团的练功厅。",
+  "access": "未确认",
+  "verify": "现为文化设施，是否对外开放待确认",
+  "address": "胜利大街与东二条交会处",
+  "level": "省保",
+  "layers": [
+   "历史",
+   "建筑",
+   "民间与流行"
+  ],
+  "search": [
+   "横滨正金银行长春支行旧址",
+   "日本横滨正金银行旧址"
+  ],
+  "sources": [
+   "https://www.thepaper.cn/newsDetail_forward_4824170",
+   "https://zh.wikipedia.org/wiki/%E5%90%89%E6%9E%97%E7%9C%81%E6%96%87%E7%89%A9%E4%BF%9D%E6%8A%A4%E5%8D%95%E4%BD%8D"
+  ],
+  "score": {
+   "lively": 36,
+   "photo": null,
+   "story": 75,
+   "source": "估计"
+  },
+  "amap": {
+   "marked": true,
+   "name": "横滨正金银行旧址",
+   "loc": "125.330127,43.906352",
+   "rating": "3.7",
+   "open": null,
+   "info": 40,
+   "scenic": 32,
+   "dev": 36,
+   "biz_per_km2": 572
+  },
+  "photos": [
+   {
+    "file": "photos/yokohama.jpg",
+    "credit": "摄影：wanghongliu，CC BY-SA 3.0，来自维基共享资源，有裁剪",
+    "year": 2013,
+    "kind": "现状",
+    "page": "https://commons.wikimedia.org/wiki/Special:Redirect/page/56816979",
+    "alt": "大门"
+   }
+  ],
+  "profile": {
+   "local_pct": 76.0,
+   "outside_pct": 24.0,
+   "devices": 438266,
+   "radius": 500,
+   "period": "20261207-20261213"
+  }
+ },
+ {
+  "name": "满铁长春电话局旧址",
+  "type": "候选",
+  "story": "1920年代后期建的电话局，兼做过放送局。近百年后，它仍是一家电信营业厅。",
+  "access": "可入内（时间待核实）",
+  "verify": "营业厅是否还在营业",
+  "address": "南广场西南角",
+  "level": "市保",
+  "layers": [
+   "历史",
+   "民间与流行"
+  ],
+  "search": [
+   "满铁长春电话局旧址",
+   "中国联通南广场营业厅"
+  ],
+  "sources": [
+   "https://www.thepaper.cn/newsDetail_forward_4824170"
+  ],
+  "score": {
+   "lively": 15,
+   "photo": null,
+   "story": 50,
+   "source": "估计"
+  },
+  "amap": {
+   "marked": false,
+   "name": null,
+   "loc": "125.333076,43.905104",
+   "rating": null,
+   "open": null,
+   "info": 0,
+   "scenic": 31,
+   "dev": 15,
+   "biz_per_km2": 254
+  },
+  "loc_precision": "大致",
+  "profile": {
+   "local_pct": 85.9,
+   "outside_pct": 14.1,
+   "devices": 401343,
+   "radius": 500,
+   "period": "20261207-20261213"
+  }
+ },
+ {
+  "name": "纪念公会堂旧址",
+  "type": "候选",
+  "story": "1922年建成，火灾后重建，讲堂可坐约1200人。做过东北电影院，1953年归长春话剧团。",
+  "access": "未确认",
+  "verify": "现名和开放情况待核实",
+  "address": "长江路581号",
+  "level": "省保",
+  "layers": [
+   "历史",
+   "文学影视"
+  ],
+  "search": [
+   "纪念公会堂旧址",
+   "长春人民艺术剧场",
+   "长春话剧院"
+  ],
+  "sources": [
+   "https://www.thepaper.cn/newsDetail_forward_4824170",
+   "https://zh.wikipedia.org/zh-cn/%E5%AE%BD%E5%9F%8E%E5%8C%BA%E5%90%84%E7%BA%A7%E6%96%87%E7%89%A9%E4%BF%9D%E6%8A%A4%E5%8D%95%E4%BD%8D%E5%88%97%E8%A1%A8"
+  ],
+  "score": {
+   "lively": 35,
+   "photo": null,
+   "story": 50,
+   "source": "估计"
+  },
+  "amap": {
+   "marked": true,
+   "name": "纪念公会堂旧址",
+   "loc": "125.331963,43.906196",
+   "rating": "2.7",
+   "open": null,
+   "info": 40,
+   "scenic": 30,
+   "dev": 35,
+   "biz_per_km2": 254
+  },
+  "profile": {
+   "local_pct": 82.2,
+   "outside_pct": 17.8,
+   "devices": 379436,
+   "radius": 500,
+   "period": "20261207-20261213"
+  }
+ },
+ {
+  "name": "汪伪“驻满大使馆”旧址",
+  "type": "候选",
+  "story": "1920年建的住宅，住过溥仪的妹妹，后来成了汪精卫政权派驻伪满的“大使馆”：两个傀儡政权在此互派使节。",
+  "access": "只看外观",
+  "verify": "单一来源，需再找一条佐证",
+  "address": "昆明街与陕西路交会处",
+  "level": "待核实",
+  "layers": [
+   "历史",
+   "名人"
+  ],
+  "search": [
+   "中华民国驻满洲国大使馆旧址",
+   "长春市城市科学研究会"
+  ],
+  "sources": [
+   "https://m.thepaper.cn/newsDetail_forward_2463883"
+  ],
+  "score": {
+   "lively": 25,
+   "photo": null,
+   "story": 50,
+   "source": "估计"
+  },
+  "amap": {
+   "marked": false,
+   "name": null,
+   "loc": "125.346172,43.902294",
+   "rating": null,
+   "open": null,
+   "info": 0,
+   "scenic": 51,
+   "dev": 25,
+   "biz_per_km2": 920
+  },
+  "profile": {
+   "local_pct": 86.7,
+   "outside_pct": 13.3,
+   "devices": 329556,
+   "radius": 500,
+   "period": "20261207-20261213"
+  }
+ },
+ {
+  "name": "南湖寮旧址",
+  "type": "候选",
+  "story": "1939年建在南湖边的大型“代用官舍”，207个房间，配食堂、浴室、乒乓球室和围棋室。部分建筑还在。",
+  "access": "只看外观",
+  "verify": "具体门牌与现用途未知",
+  "address": "科园路北侧，南湖附近",
+  "level": "未查到",
+  "layers": [
+   "历史",
+   "建筑"
+  ],
+  "search": [
+   "南湖寮旧址",
+   "南湖寮"
+  ],
+  "sources": [
+   "https://culture.cnjiwang.com/gxt/202507/3961408.html"
+  ],
+  "score": {
+   "lively": 20,
+   "photo": null,
+   "story": 50,
+   "source": "估计"
+  },
+  "amap": {
+   "marked": false,
+   "name": null,
+   "loc": "125.313977,43.854619",
+   "rating": null,
+   "open": null,
+   "info": 0,
+   "scenic": 39,
+   "dev": 20,
+   "biz_per_km2": 33
+  },
+  "loc_precision": "未定位"
+ },
+ {
+  "name": "泰发合商场旧址",
+  "type": "候选",
+  "story": "1934年孙秀三等人合办，是当时商埠地最大的中国人商场。楼还在，但已改建。",
+  "access": "未确认",
+  "verify": "现名、现用途、创办人姓名用字待核实",
+  "address": "大马路与西四马路交会西北角",
+  "level": "市保",
+  "layers": [
+   "历史",
+   "民间与流行"
+  ],
+  "search": [
+   "泰发合商场旧址",
+   "泰发合"
+  ],
+  "sources": [
+   "https://culture.cnjiwang.com/ccws/202001/3038166.html"
+  ],
+  "score": {
+   "lively": 16,
+   "photo": null,
+   "story": 50,
+   "source": "估计"
+  },
+  "amap": {
+   "marked": false,
+   "name": null,
+   "loc": "125.340097,43.896444",
+   "rating": null,
+   "open": null,
+   "info": 0,
+   "scenic": 31,
+   "dev": 16,
+   "biz_per_km2": 961
+  },
+  "profile": {
+   "local_pct": 86.2,
+   "outside_pct": 13.8,
+   "devices": 407631,
+   "radius": 500,
+   "period": "20261207-20261213"
+  }
+ },
+ {
+  "name": "鼎丰真旧址",
+  "type": "候选",
+  "story": "1910年代创办的老字号糕点铺，1956年搬进大马路这栋三层转角楼，几代长春人在这里买点心。",
+  "access": "未确认",
+  "verify": "门店是否仍在原址营业",
+  "address": "大马路690号",
+  "level": "市保",
+  "layers": [
+   "历史",
+   "民间与流行"
+  ],
+  "search": [
+   "鼎丰真 大马路",
+   "鼎丰真"
+  ],
+  "sources": [
+   "https://culture.cnjiwang.com/ccws/202001/3038166.html",
+   "http://www.tcmap.com.cn/scene/4/changchunshidiqipishijiwenwubaohudanwei.html"
+  ],
+  "score": {
+   "lively": 60,
+   "photo": null,
+   "story": 50,
+   "source": "估计"
+  },
+  "amap": {
+   "marked": true,
+   "name": "鼎丰真(四道街店)",
+   "loc": "125.343250,43.888821",
+   "rating": "4.6",
+   "open": "周一至周日 08:00-18:00",
+   "info": 80,
+   "scenic": 40,
+   "dev": 60,
+   "biz_per_km2": 1256
+  },
+  "profile": {
+   "local_pct": 87.5,
+   "outside_pct": 12.5,
+   "devices": 331230,
+   "radius": 500,
+   "period": "20261207-20261213"
+  }
+ },
+ {
+  "name": "商埠新市场（新民胡同）",
+  "type": "候选",
+  "story": "1917年开办的老市场，里面的胡同后来改叫新民胡同，当年聚着商号和戏园。",
+  "access": "未确认",
+  "verify": "原貌是否还在",
+  "address": "西四马路与西五马路之间",
+  "level": "未查到",
+  "layers": [
+   "历史",
+   "民间与流行"
+  ],
+  "search": [
+   "新民胡同"
+  ],
+  "sources": [
+   "https://culture.cnjiwang.com/ccws/202001/3038166.html"
+  ],
+  "score": {
+   "lively": null,
+   "photo": null,
+   "story": 50,
+   "source": "估计"
+  }
+ },
+ {
+  "name": "长春天主教堂",
+  "type": "候选",
+  "story": "1895年法国传教士来到长春，1898年在这里建起第一座教堂。现在的哥特式教堂1930年动工，两年后完工。",
+  "access": "可入内（时间待核实）",
+  "verify": "非弥撒时间能否参观",
+  "address": "东四道街",
+  "level": "市保",
+  "layers": [
+   "历史",
+   "建筑"
+  ],
+  "search": [
+   "长春天主教堂",
+   "长春圣德肋撒教堂",
+   "东四道街天主教堂"
+  ],
+  "sources": [
+   "https://en.wikipedia.com/wiki/St._Theresa%27s_Cathedral,_Changchun",
+   "https://zh.wikipedia.org/zh-hans/%E9%95%BF%E6%98%A5%E5%B8%82%E5%8D%97%E5%85%B3%E5%8C%BA%E5%90%84%E7%BA%A7%E6%96%87%E7%89%A9%E4%BF%9D%E6%8A%A4%E5%8D%95%E4%BD%8D%E5%88%97%E8%A1%A8"
+  ],
+  "score": {
+   "lively": 53,
+   "photo": null,
+   "story": 50,
+   "source": "估计"
+  },
+  "amap": {
+   "marked": true,
+   "name": "天主教堂",
+   "loc": "125.346719,43.890749",
+   "rating": "4.5",
+   "open": "06:00-17:30 最晚进入17:30",
+   "info": 60,
+   "scenic": 46,
+   "dev": 53,
+   "biz_per_km2": 378
+  },
+  "profile": {
+   "local_pct": 87.6,
+   "outside_pct": 12.4,
+   "devices": 390909,
+   "radius": 500,
+   "period": "20261207-20261213"
+  }
+ },
+ {
+  "name": "般若寺",
+  "type": "候选",
+  "story": "1920年代因倓虚法师来长春讲《般若心经》而建，1931年迁到现址，长春人叫它“大庙”。",
+  "access": "可入内（时间待核实）",
+  "verify": "始建年有1922、1923两说；可能已较热门",
+  "address": "长春大街377号",
+  "level": "市保",
+  "layers": [
+   "历史",
+   "建筑",
+   "名人",
+   "民间与流行"
+  ],
+  "search": [
+   "般若寺"
+  ],
+  "sources": [
+   "https://m.maigoo.com/citiao/79768.html",
+   "https://zh.wikipedia.org/zh-hans/%E9%95%BF%E6%98%A5%E5%B8%82%E5%8D%97%E5%85%B3%E5%8C%BA%E5%90%84%E7%BA%A7%E6%96%87%E7%89%A9%E4%BF%9D%E6%8A%A4%E5%8D%95%E4%BD%8D%E5%88%97%E8%A1%A8"
+  ],
+  "score": {
+   "lively": 69,
+   "photo": null,
+   "story": 100,
+   "source": "估计"
+  },
+  "amap": {
+   "marked": true,
+   "name": "护国般若寺",
+   "loc": "125.328106,43.889223",
+   "rating": "4.6",
+   "open": "周二至周日08:00-15:00,周一关闭,节假日以官方通知为准",
+   "info": 80,
+   "scenic": 58,
+   "dev": 69,
+   "biz_per_km2": 553
+  },
+  "profile": {
+   "local_pct": 82.9,
+   "outside_pct": 17.1,
+   "devices": 459411,
+   "radius": 500,
+   "period": "20261207-20261213"
+  }
+ },
+ {
+  "name": "新民广场",
+  "type": "候选",
+  "story": "1937年溥仪登高眺望“新京”建设的地方，当时叫安民广场。后来电影《刘胡兰》在这里拍摄。",
+  "access": "可入内（时间待核实）",
+  "verify": "交通环岛，注意安全",
+  "address": "新民大街南端",
+  "level": "未查到",
+  "layers": [
+   "历史",
+   "文学影视",
+   "名人"
+  ],
+  "search": [
+   "新民广场"
+  ],
+  "sources": [
+   "https://news.sina.cn/znl/2024-12-14/detail-inczkwqz5064258.d.html",
+   "http://wglj.changchun.gov.cn/zjwgl_44812/ysczhyc/202608/t20260831_3508770.html"
+  ],
+  "score": {
+   "lively": 50,
+   "photo": null,
+   "story": 75,
+   "source": "估计"
+  },
+  "amap": {
+   "marked": true,
+   "name": "新民广场",
+   "loc": "125.308119,43.863932",
+   "rating": "4.6",
+   "open": "00:00-24:00",
+   "info": 60,
+   "scenic": 41,
+   "dev": 50,
+   "biz_per_km2": 282
+  },
+  "profile": {
+   "local_pct": 83.6,
+   "outside_pct": 16.4,
+   "devices": 321457,
+   "radius": 500,
+   "period": "20261207-20261213"
+  }
+ },
+ {
+  "name": "54路电车春城大街段",
+  "type": "候选",
+  "story": "长春仅存的老有轨电车线，《人世间》里周秉昆常骑车经过，背后是一座老三层小楼。",
+  "access": "可入内（时间待核实）",
+  "verify": "可能已成打卡点",
+  "address": "春城大街，南阳路至创业大街",
+  "level": "未查到",
+  "layers": [
+   "交通地理",
+   "文学影视",
+   "民间与流行"
+  ],
+  "search": [
+   "54路有轨电车",
+   "春城大街 有轨电车"
+  ],
+  "sources": [
+   "http://www.luyuan.gov.cn/zwdt/lyq/202210/t20221025_3075758.html",
+   "https://news.qq.com/rain/a/20250811A04JJ600"
+  ],
+  "score": {
+   "lively": 18,
+   "photo": null,
+   "story": 75,
+   "source": "估计"
+  },
+  "amap": {
+   "marked": true,
+   "name": "南阳路(有轨电车站)",
+   "loc": "125.262633,43.874937",
+   "rating": null,
+   "open": null,
+   "info": 20,
+   "scenic": 17,
+   "dev": 18,
+   "biz_per_km2": 137
+  },
+  "profile": {
+   "local_pct": 90.6,
+   "outside_pct": 9.4,
+   "devices": 151417,
+   "radius": 500,
+   "period": "20261207-20261213"
+  }
+ },
+ {
+  "name": "伪满皇宫博物院",
+  "type": "对照",
+  "story": "溥仪做傀儡皇帝时的住处，5A景区，《末代皇帝》《人世间》在此取景。",
+  "access": "可入内（时间待核实）",
+  "verify": "",
+  "address": "光复北路5号",
+  "level": "国保",
+  "layers": [
+   "历史",
+   "文学影视",
+   "建筑",
+   "名人"
+  ],
+  "search": [
+   "伪满皇宫博物院"
+  ],
+  "sources": [
+   "https://www.sina.cn/news/detail/5241625715409466.html",
+   "https://news.qq.com/rain/a/20230611A03QBE00"
+  ],
+  "score": {
+   "lively": 92,
+   "photo": null,
+   "story": 100,
+   "source": "估计"
+  },
+  "amap": {
+   "marked": true,
+   "name": "伪满皇宫博物院",
+   "loc": "125.348749,43.905618",
+   "rating": "4.8",
+   "open": "08-07至09-06 周一至周四 08:30-17:30 最晚进入16:30；08-07至09-06 周五至周日 08:30-18:30 最晚进入17:30；09-07至09-24 周一至周日 08:30-17:30 最晚进入16:30；09-25至10-02 周一至周日 08:30-19:00 最晚进入17:40；10-03至10-06 周一至周日 08:10-19:00 最晚进入17:40；10-07至10-07 周一至周日 08:30-19:00 最晚进入17:40；10-08至12-31 周一至周日 08:30-17:30 最晚进入16:30",
+   "info": 100,
+   "scenic": 84,
+   "dev": 92,
+   "biz_per_km2": 142
+  },
+  "profile": {
+   "local_pct": 84.7,
+   "outside_pct": 15.3,
+   "devices": 226341,
+   "radius": 500,
+   "period": "20261207-20261213"
+  }
+ },
+ {
+  "name": "长影旧址博物馆",
+  "type": "对照",
+  "story": "新中国第一家电影制片厂，《人世间》里的“人民电影院”。",
+  "access": "可入内（时间待核实）",
+  "verify": "",
+  "address": "红旗街1118号",
+  "level": "国保",
+  "layers": [
+   "历史",
+   "文学影视",
+   "建筑"
+  ],
+  "search": [
+   "长影旧址博物馆"
+  ],
+  "sources": [
+   "https://news.qq.com/rain/a/20230611A03QBE00",
+   "https://www.peopleapp.com/article/7006980/6863721"
+  ],
+  "score": {
+   "lively": 80,
+   "photo": null,
+   "story": 75,
+   "source": "估计"
+  },
+  "amap": {
+   "marked": true,
+   "name": "长影旧址博物馆",
+   "loc": "125.292355,43.863640",
+   "rating": "4.7",
+   "open": "9:00-19:00；洗印车间:冬季:9:00-16:30；夏季:9:00-17:00",
+   "info": 100,
+   "scenic": 60,
+   "dev": 80,
+   "biz_per_km2": 289
+  },
+  "profile": {
+   "local_pct": 78.8,
+   "outside_pct": 21.2,
+   "devices": 385840,
+   "radius": 500,
+   "period": "20261207-20261213"
+  }
+ },
+ {
+  "name": "长春水文化生态园",
+  "type": "对照",
+  "story": "1932年动工的净水厂，曾是长春唯一的水源，2018年改成公园，《人世间》在此取景。",
+  "access": "可入内（时间待核实）",
+  "verify": "",
+  "address": "亚泰大街7398号",
+  "level": "市保",
+  "layers": [
+   "历史",
+   "文学影视",
+   "建筑"
+  ],
+  "search": [
+   "长春水文化生态园"
+  ],
+  "sources": [
+   "https://www.stdaily.com/web/gdxw/2026-10/13/content_595225.html",
+   "https://gs.ctrip.com/html5/you/travels/100031/4101593.html"
+  ],
+  "score": {
+   "lively": 74,
+   "photo": null,
+   "story": 75,
+   "source": "估计"
+  },
+  "amap": {
+   "marked": true,
+   "name": "长春水文化生态园",
+   "loc": "125.342876,43.845116",
+   "rating": "4.8",
+   "open": "周一至周日 00:00-24:00",
+   "info": 80,
+   "scenic": 68,
+   "dev": 74,
+   "biz_per_km2": 50
+  },
+  "profile": {
+   "local_pct": 90.8,
+   "outside_pct": 9.2,
+   "devices": 104746,
+   "radius": 500,
+   "period": "20261207-20261213"
+  }
+ },
+ {
+  "name": "地质宫（文化广场）",
+  "type": "对照",
+  "story": "《人世间》里的“吉春火车站”，长春的地标广场。",
+  "access": "可入内（时间待核实）",
+  "verify": "",
+  "address": "文化广场北侧",
+  "level": "省保",
+  "layers": [
+   "文学影视",
+   "民间与流行"
+  ],
+  "search": [
+   "地质宫",
+   "长春文化广场"
+  ],
+  "sources": [
+   "http://wglj.changchun.gov.cn/zjwgl_44812/ysczhyc/202608/t20260831_3508770.html",
+   "https://zh.wikipedia.org/wiki/%E5%90%89%E6%9E%97%E7%9C%81%E6%96%87%E7%89%A9%E4%BF%9D%E6%8A%A4%E5%8D%95%E4%BD%8D"
+  ],
+  "score": {
+   "lively": 35,
+   "photo": null,
+   "story": 50,
+   "source": "估计"
+  },
+  "amap": {
+   "marked": true,
+   "name": "吉林大学朝阳校区地质宫",
+   "loc": "125.307929,43.882461",
+   "rating": "4.5",
+   "open": null,
+   "info": 40,
+   "scenic": 29,
+   "dev": 35,
+   "biz_per_km2": 88
+  },
+  "profile": {
+   "local_pct": 80.0,
+   "outside_pct": 20.0,
+   "devices": 326406,
+   "radius": 500,
+   "period": "20261207-20261213"
+  }
+ },
+ {
+  "name": "丰乐剧场（吉林省音乐厅）",
+  "type": "对照",
+  "story": "1930年代的老剧场，修缮后改为音乐厅，2026年新年前后重新开放。",
+  "access": "可入内（时间待核实）",
+  "verify": "始建年有1933、1935两说",
+  "address": "重庆路与人民大街交会处",
+  "level": "省保",
+  "layers": [
+   "历史",
+   "建筑",
+   "民间与流行"
+  ],
+  "search": [
+   "吉林省音乐厅",
+   "丰乐剧场"
+  ],
+  "sources": [
+   "https://paper.people.com.cn/rmrbhwb/pc/content/202512/17/content_30125042.html",
+   "https://www.chinadaily.com.cn/a/202601/05/WS695b12e1a310d6866eb31f13.html"
+  ],
+  "score": {
+   "lively": 65,
+   "photo": null,
+   "story": 75,
+   "source": "估计"
+  },
+  "amap": {
+   "marked": true,
+   "name": "吉林省音乐厅",
+   "loc": "125.322214,43.891642",
+   "rating": "4.6",
+   "open": "周一至周五 09:00-17:00；周六至周日 全天关闭；具体营业状态以当天开放情况为准",
+   "info": 80,
+   "scenic": 49,
+   "dev": 65,
+   "biz_per_km2": 602
+  }
+ },
+ {
+  "name": "伪满国务院旧址",
+  "type": "对照",
+  "story": "1937年溥仪曾登上楼顶看“新京”。所在的新民大街2025年改造后，已成热门街区。",
+  "access": "未确认",
+  "verify": "现为吉林大学教学楼",
+  "address": "新民大街",
+  "level": "国保",
+  "layers": [
+   "历史",
+   "建筑",
+   "名人"
+  ],
+  "search": [
+   "伪满洲国国务院旧址",
+   "伪满国务院旧址"
+  ],
+  "sources": [
+   "https://news.sina.cn/znl/2024-12-14/detail-inczkwqz5064258.d.html",
+   "https://www.chinanews.com.cn/gn/2026/07-06/10653610.shtml"
+  ],
+  "score": {
+   "lively": 70,
+   "photo": null,
+   "story": 75,
+   "source": "估计"
+  },
+  "amap": {
+   "marked": true,
+   "name": "伪满洲国国务院旧址",
+   "loc": "125.309541,43.876690",
+   "rating": "4.3",
+   "open": "周一至周日 00:00-24:00",
+   "info": 93,
+   "scenic": 46,
+   "dev": 70,
+   "biz_per_km2": 140
+  }
+ }
+]
