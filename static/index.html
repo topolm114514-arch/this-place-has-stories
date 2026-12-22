@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>此地有故事</title>
+<link rel="stylesheet" href="/static/vendor/leaflet/leaflet.min.css">
+<style>
+:root{--bg:#f6f1e7;--card:#fffdf8;--ink:#2b2620;--sub:#7a6f60;--line:#e4dac7;--accent:#9c3d2a;--ok:#3d6b4f}
+@media (prefers-color-scheme:dark){:root{--bg:#1d1a16;--card:#27231e;--ink:#efe7d8;--sub:#a99d8a;--line:#3a342b;--accent:#e08a6f;--ok:#8fc4a1}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
+main{max-width:640px;margin:0 auto;padding:20px 16px 60px}
+h1{font-size:28px;margin:8px 0 2px;letter-spacing:2px}
+.tag{color:var(--sub);margin:0 0 20px;font-size:14px}
+h2{font-size:17px;margin:26px 0 10px}
+textarea{width:100%;min-height:84px;padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font:inherit;resize:vertical}
+button{font:inherit;cursor:pointer}
+.ex{display:block;width:100%;text-align:left;margin:6px 0;padding:9px 12px;border:1px dashed var(--line);border-radius:10px;background:transparent;color:var(--sub)}
+.go{margin-top:10px;width:100%;padding:12px;border:0;border-radius:10px;background:var(--accent);color:#fff;font-weight:600}
+.go:disabled{opacity:.5}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
+.sl{margin:10px 0}.sl .r{display:flex;justify-content:space-between;font-size:13px;color:var(--sub)}
+input[type=range]{width:100%;accent-color:var(--accent)}
+.chips span{display:inline-block;margin:4px 6px 0 0;padding:2px 10px;border-radius:99px;background:var(--line);font-size:13px}
+#map{height:260px;border-radius:12px;border:1px solid var(--line);margin:12px 0}
+.loc{font-size:13px;color:var(--sub);display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.loc button{padding:4px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+.place{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin:12px 0}
+.place h3{margin:0 0 4px;font-size:18px}
+.meta{font-size:13px;color:var(--sub)}
+.est{font-size:12px;color:var(--accent);border:1px solid var(--accent);border-radius:4px;padding:0 4px;margin-left:4px}
+.row{margin:8px 0 0}.row b{color:var(--accent);font-weight:600}
+.warn{color:#b5651d}
+.src a{font-size:12px;color:var(--sub);margin-right:8px;word-break:break-all}
+.pill{display:inline-block;font-size:12px;border-radius:4px;padding:0 6px;margin-right:6px;border:1px solid var(--line)}
+.ok{color:var(--ok)}
+.foot{font-size:14px;color:var(--sub)}
+.foot li{margin:6px 0}
+figure{margin:8px 0 0}figure img{width:100%;display:block;border-radius:8px}
+figcaption{font-size:12px;color:var(--sub);margin-top:4px;line-height:1.5}figcaption a{color:var(--sub)}
+.ph{display:grid;gap:8px}.ph.two{grid-template-columns:1fr 1fr}.ph.two img{height:120px;object-fit:cover}
+.hero{margin:0 0 14px}.hero img{aspect-ratio:16/9;object-fit:cover}
+.dot{width:26px;height:26px;border-radius:50%;background:var(--accent);color:#fff;text-align:center;line-height:26px;font-weight:700;border:2px solid #fff}
+.me{width:14px;height:14px;border-radius:50%;background:#2a6fdb;border:3px solid #fff;box-shadow:0 0 0 2px #2a6fdb55}
+</style>
+</head>
+<body>
+<main>
+<h1>此地有故事</h1>
+<p class="tag">地图告诉你这是哪里，我们告诉你这里发生过什么。（只做长春）</p>
+<figure class="hero"><img src="/static/photos/club_side.jpg" alt="宽城子火车站俱乐部旧址" loading="lazy"></figure>
+
+<h2>说说你想去什么样的地方</h2>
+<textarea id="q" placeholder="比如：想一个人安静走走，喜欢老铁路……"></textarea>
+<button class="ex" data-t="喜欢老铁路，想一个人安静走走，好不好看无所谓">喜欢老铁路，想一个人安静走走，好不好看无所谓</button>
+<button class="ex" data-t="想拍好看的照片，但别太挤，最好有点故事">想拍好看的照片，但别太挤，最好有点故事</button>
+<button class="ex" data-t="带爸妈逛逛，热闹一点，他们喜欢老电影">带爸妈逛逛，热闹一点，他们喜欢老电影</button>
+<button class="go" id="go">找地方</button>
+
+<section id="res" hidden>
+  <h2>我理解的是这样，不对可以拖</h2>
+  <div class="panel">
+    <div class="sl"><div class="r"><span>安静</span><span>热闹</span></div><input type="range" id="s_lively" min="0" max="100"></div>
+    <div class="sl"><div class="r"><span>不在意好不好看</span><span>要出片</span></div><input type="range" id="s_photo" min="0" max="100"></div>
+    <div class="sl"><div class="r"><span>随便逛</span><span>要故事</span></div><input type="range" id="s_story" min="0" max="100"></div>
+    <div class="chips" id="chips"></div>
+    <div class="meta" id="by"></div>
+  </div>
+
+  <h2>地图和地点</h2>
+  <div class="loc"><span id="locTxt"></span><button id="useGps">用当前位置</button><span>或点地图选点，或输入地址：</span>
+    <input id="addr" placeholder="如：长春站" style="padding:4px 8px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);width:120px"><button id="addrGo">定位</button><button id="isoBtn">看步行 15 分钟范围</button></div>
+  <div id="map"></div>
+  <div id="cards"></div>
+
+  <h2>顺便吃点好的（人工精选）</h2>
+  <div class="meta">店铺信息来自高德；“线索”来自人工浏览，到店确认前仅供参考。城区边缘的店也保留，路程请自行判断。</div>
+  <div id="shops"></div>
+</section>
+
+<h2>方法与局限</h2>
+<ul class="foot">
+  <li>大模型只负责把你的话转成几个数值，<b>不推荐地点、不写故事</b>。排序是固定公式，故事只来自我们整理并标明出处的资料。</li>
+  <li>“热闹”目前用的是<b>开发程度</b>（高德信息丰富度和周边景点密度），不是真实客流。我们用 6 处热门景点做了初步对照，平均 69 分，对 29 处候选地点平均 36 分，只能说“初步有效”，不能说准确率，也有例外（如地质宫）。</li>
+  <li>我们还试过用千舆客群画像的“总设备数”当真实客流：成功算出的 4 处热门景点（周设备数中位数约 27.6 万）与 28 处候选地点（约 33 万）没有区别（与开发程度的相关系数约 0.09），因为 500 米内的设备主要是居民和上班族，所以没有用它代替“热闹”，只用其中的常驻城市构成做说明。</li>
+  <li>“出片”分数高德没有，需要实地打分；没打分的标“估计”，按 50 分参与计算。</li>
+  <li>距离和步行时间：排序默认用直线距离×1.3 估算。已接入千舆等时圈，本公开演示仅使用预先计算的缓存；未命中时退回估算。店铺附近故事的实际步行时间由高德路线接口返回，失败时不显示。</li>
+  <li>民宅、医院、办公楼只看外观，请勿打扰。部分资料来自 2018–2020 年，现状请以现场为准；“待核实”的内容未经确认。</li>
+</ul>
+</main>
+
+<script src="/static/vendor/leaflet/leaflet.min.js"></script>
+<script>
+const HOBBY_LAYER={"铁路工业":"交通地理","电影文学":"文学影视","历史事件":"历史","老建筑":"建筑","老字号市井":"民间与流行"};
+const W={lively:.45,photo:.30,story:.25,hobby:.25};
+let ISO=null,isoLayer,pendingIso="",wantIso=false;const isoFail=new Set(),isoCache={};
+const isoKey=m=>`${me.lng.toFixed(4)},${me.lat.toFixed(4)},${m}`;
+function inPoly(lat,lng,poly){let c=false;for(let i=0,j=poly.length-1;i<poly.length;j=i++){const[yi,xi]=poly[i],[yj,xj]=poly[j];
+  if((yi>lat)!==(yj>lat)&&lng<(xj-xi)*(lat-yi)/(yj-yi)+xi)c=!c}return c}
+async function ensureIso(m){const k=isoKey(m);if((ISO&&ISO.key===k)||pendingIso===k||isoFail.has(k))return;pendingIso=k;
+  try{const r=await (await fetch(`/api/isochrone?lng=${me.lng}&lat=${me.lat}&minutes=${m}`)).json();
+    if(r.ok&&pendingIso===k){ISO={key:k,poly:r.polygon,minutes:m};pendingIso="";render();return}}catch(e){}
+  if(pendingIso===k){pendingIso="";isoFail.add(k)}}
+let PLACES=[],intent=null,me={lng:125.3253,lat:43.9076,name:"长春站附近（默认）"},map,layer,meMarker;
+const $=id=>document.getElementById(id);
+
+// ---------- 坐标 ----------
+function distM(a,b){const R=6371000,t=x=>x*Math.PI/180,dl=t(b.lat-a.lat),dg=t(b.lng-a.lng);
+  const h=Math.sin(dl/2)**2+Math.cos(t(a.lat))*Math.cos(t(b.lat))*Math.sin(dg/2)**2;return 2*R*Math.asin(Math.sqrt(h))}
+function estMin(p){return Math.round(distM(me,p)*1.3/75)}   // 直线×1.3，75 米/分钟
+function wgs2gcj(lng,lat){ // 浏览器定位是 WGS-84，高德是 GCJ-02
+  const a=6378245.0,ee=0.00669342162296594323,pi=Math.PI;
+  const tl=(x,y)=>{let r=-100+2*x+3*y+.2*y*y+.1*x*y+.2*Math.sqrt(Math.abs(x));r+=(20*Math.sin(6*x*pi)+20*Math.sin(2*x*pi))*2/3;r+=(20*Math.sin(y*pi)+40*Math.sin(y/3*pi))*2/3;r+=(160*Math.sin(y/12*pi)+320*Math.sin(y*pi/30))*2/3;return r};
+  const tg=(x,y)=>{let r=300+x+2*y+.1*x*x+.1*x*y+.1*Math.sqrt(Math.abs(x));r+=(20*Math.sin(6*x*pi)+20*Math.sin(2*x*pi))*2/3;r+=(20*Math.sin(x*pi)+40*Math.sin(x/3*pi))*2/3;r+=(150*Math.sin(x/12*pi)+300*Math.sin(x/30*pi))*2/3;return r};
+  let dl=tl(lng-105,lat-35),dg=tg(lng-105,lat-35);const rl=lat/180*pi;let m=Math.sin(rl);m=1-ee*m*m;const sm=Math.sqrt(m);
+  dl=dl*180/((a*(1-ee))/(m*sm)*pi);dg=dg*180/(a/sm*Math.cos(rl)*pi);return{lng:lng+dg,lat:lat+dl}}
+
+// ---------- 排序（与交接文档一致） ----------
+function sc(p,k){const v=p.score&&p.score[k];return v==null?{v:50,est:true}:{v,est:false}}
+function rank(){
+  const I=intent,hobs=Object.entries(I.hobbies||{});
+  const hasH=hobs.length>0, k=hasH?1-W.hobby:1;
+  return PLACES.filter(p=>p.amap&&p.amap.loc&&p.loc_precision!=="未定位").map(p=>{
+    const loc=(p.amap.loc).split(",");p.lng=+loc[0];p.lat=+loc[1];
+    const L=sc(p,"lively"),P=sc(p,"photo"),S=sc(p,"story");
+    // story 分：故事层数×25，最高 100；已有字段为准
+    let pen=k*(W.lively*Math.abs(I.lively-L.v)/100+W.photo*Math.max(0,I.photo-P.v)/100+W.story*Math.max(0,I.story-S.v)/100);
+    let hit=[];
+    if(hasH){let tot=0,got=0;for(const[h,w]of hobs){tot+=w;if(p.layers.includes(HOBBY_LAYER[h])){got+=w;hit.push(h)}}
+      pen+=W.hobby*(1-(tot?got/tot:0))}
+    const lim=I.limits||{},min=estMin(p);let ban=null;
+    const useIso=lim.max_minutes&&ISO&&ISO.key===isoKey(lim.max_minutes);
+    if(useIso){if(!inPoly(p.lat,p.lng,ISO.poly))ban="超出时间"}
+    else if(lim.max_minutes&&min>lim.max_minutes)ban="超出时间";
+    if(!lim.max_minutes&&min>30)pen+=0.2*Math.min(1,(min-30)/90); // 没限时间时，太远的地点适度扣分
+    if(lim.must_enter){if(p.access.startsWith("只看外观"))ban="不能进入";else if(p.access==="未确认")pen+=.1}
+    return{p,fit:1-pen,hit,min,est:L.est||P.est||S.est,ban,L,P,S,iso:!!useIso}
+  }).filter(r=>!r.ban).sort((a,b)=>b.fit-a.fit).slice(0,5)}
+
+// ---------- 渲染 ----------
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function why(r){const p=r.p,a=[];
+  if(r.hit.length)a.push("符合你的爱好："+r.hit.join("、"));
+  a.push(`热闹程度（开发程度）${r.L.v}，${r.L.v<40?"比较安静":r.L.v<65?"人不算多":"人气较高"}`);
+  if(r.S.v>=75)a.push(`故事层次丰富（${p.layers.join("、")}）`);else a.push("涉及："+p.layers.join("、"));
+  return a.join("；")+"。"}
+function dislike(r){const p=r.p,a=[];
+  if(p.access.startsWith("只看外观"))a.push("想进去参观的人：这里只能看外观");
+  if(p.access==="未确认")a.push("想确保能进去的人：能否入内暂未确认");
+  if(r.L.v<30)a.push("怕偏僻冷清的人：周边配套少");
+  if(r.L.v>=70)a.push("想清静的人：人气较高，可能偏热闹");
+  if(p.type==="对照")a.push("想避开热门景点的人：这是热门景点");
+  if(p.name.includes("旧址")&&!(p.amap&&p.amap.marked))a.push("喜欢好找的人：高德上没有标注，需按地址找");
+  return a.filter(Boolean).join("；")||"没有明显不适合的人群，但现场情况请自行判断。"}
+function access(p){const t=p.access;
+  if(t.startsWith("只看外观"))return`<span class="pill warn">只看外观，请勿打扰</span>`;
+  if(t.startsWith("可入内"))return`<span class="pill ok">可入内</span>${t.includes("待核实")?"（时间待核实）":""}`;
+  return`<span class="pill">能否入内未确认</span>`}
+function photos(p){const a=p.photos||[];if(!a.length)return"";
+  const tag=x=>x.kind==="老照片"?`历史照片（${x.year} 年前）`:`${x.year} 年拍摄，不是现状`;
+  const cap=x=>`<figcaption>${esc(x.alt)}　${tag(x)}</figcaption>`;
+  return`<div class="ph">${a.map(x=>`<figure><img src="/static/${esc(x.file)}" alt="${esc(p.name+" "+x.alt)}" loading="lazy">${cap(x)}</figure>`).join("")}</div>`}
+function render(){
+  const rs=rank();
+  $("s_lively").value=intent.lively;$("s_photo").value=intent.photo;$("s_story").value=intent.story;
+  const ch=[];for(const[h,w]of Object.entries(intent.hobbies||{}))ch.push(`爱好：${h}`);
+  const l=intent.limits||{};if(l.max_minutes)ch.push(`限制：${l.max_minutes} 分钟内`);if(l.must_enter)ch.push("限制：要能进去");if(l.with)ch.push(`同行：${l.with}`);
+  $("chips").innerHTML=ch.map(c=>`<span>${esc(c)}</span>`).join("");
+  $("locTxt").textContent="出发点："+me.name;
+  layer.clearLayers();isoLayer.clearLayers();
+  const im=(intent.limits&&intent.limits.max_minutes)||(wantIso?15:0);
+  if(im){ensureIso(im);if(ISO&&ISO.key===isoKey(im))L.polygon(ISO.poly,{color:"#2a6fdb",weight:1,fillOpacity:.12}).addTo(isoLayer)}
+  const pts=[[me.lat,me.lng]];
+  rs.forEach((r,i)=>{L.marker([r.p.lat,r.p.lng],{icon:L.divIcon({className:"",html:`<div class="dot">${i+1}</div>`,iconSize:[26,26]})}).addTo(layer).bindTooltip(r.p.name);pts.push([r.p.lat,r.p.lng])});
+  meMarker.setLatLng([me.lat,me.lng]);
+  if(rs.length)map.fitBounds(pts,{padding:[30,30],maxZoom:15});
+  $("cards").innerHTML=rs.length?rs.map((r,i)=>{const p=r.p,a=p.amap||{};
+    return`<article class="place"><h3>${i+1}. ${esc(p.name)}</h3>${photos(p)}
+    <div class="meta">${access(p)}${esc(p.address)} · ${r.iso?`在步行 ${intent.limits.max_minutes} 分钟范围内<span class="est">千舆等时圈</span>`:`步行约 ${r.min} 分钟<span class="est">估算</span>`}${r.est?'<span class="est">分数含估计</span>':""}</div>
+    <div class="row"><b>为什么推荐　</b>${esc(why(r))}</div>
+    <div class="row"><b>谁可能不喜欢　</b>${esc(dislike(r))}</div>
+    <div class="row"><b>故事　</b>${esc(p.story)}</div>
+    ${p.verify?`<div class="row meta">待核实：${esc(p.verify)}</div>`:""}
+    ${p.loc_precision==="大致"?`<div class="row meta warn">地图上的位置只是大致范围，具体以现场为准。</div>`:""}
+    ${a.open?`<div class="row meta">营业时间（高德）：${esc(a.open)}</div>`:""}
+    ${p.profile?`<div class="row meta">周边人群（千舆客群画像，500 米内一周）：常驻长春的占 ${p.profile.local_pct}%，外地常驻约 ${p.profile.outside_pct}%。含周边居民和上班族，不代表游客数量。</div>`:""}
+    <div class="row src">来源：${(p.sources||[]).map((u,j)=>`<a href="${esc(u)}" target="_blank" rel="noopener">[${j+1}]</a>`).join("")}</div></article>`}).join("")
+    :`<p class="meta">按现在的条件没有合适的地点，试着放宽限制。</p>`;
+  renderShops()}
+
+// ---------- 店铺：同一份意图，按场景标签匹配；附近的故事用高德真实步行时间 ----------
+let SHOPS=[];const walkCache={};
+function wantTags(){const t=[],I=intent;
+  if(I.lively<40)t.push("安静","一个人");
+  if(I.photo>=60)t.push("拍照","约会","纪念日");
+  if(I.lively>=65||(I.limits&&I.limits.with))t.push("朋友聚");return t}
+async function walkMin(a,b){const k=a+"|"+b;if(k in walkCache)return walkCache[k];
+  try{const r=await (await fetch(`/api/walk?origin=${a}&destination=${b}`)).json();return walkCache[k]=r.minutes}catch(e){return null}}
+async function nearestStory(s,el){
+  const loc=s.amap.loc.split(","),pt={lng:+loc[0],lat:+loc[1]};
+  let poly=null;const ik=s.amap.loc;
+  if(ik in isoCache)poly=isoCache[ik];else{try{const r=await (await fetch(`/api/isochrone?lng=${pt.lng}&lat=${pt.lat}&minutes=15`)).json();if(r.ok)poly=isoCache[ik]=r.polygon}catch(e){}}
+  const near=PLACES.filter(p=>p.amap&&p.amap.loc&&!p.loc_precision).map(p=>{const q=p.amap.loc.split(",");return{p,d:distM(pt,{lng:+q[0],lat:+q[1]}),lng:+q[0],lat:+q[1]}})
+    .filter(x=>poly?inPoly(x.lat,x.lng,poly):x.d<=1100).sort((a,b)=>a.d-b.d).slice(0,2);
+  let best=null;
+  for(const x of near){const m=await walkMin(s.amap.loc,x.p.amap.loc);if(m!=null&&m<=15&&(!best||m<best.m))best={m,name:x.p.name}}
+  if(best)el.innerHTML=`<b>附近的故事　</b>步行 ${best.m} 分钟：${esc(best.name)}（${poly?"千舆等时圈圈定范围，":"按直线距离圈定范围，"}高德步行路线算时间）`}  // 没有就不显示
+function renderShops(){
+  const tags=wantTags(),A=m=>m.amap;
+  const rs=SHOPS.map(s=>{const q=A(s).loc.split(",");return{s,hit:s.scene.filter(x=>tags.includes(x)).length,d:distM(me,{lng:+q[0],lat:+q[1]})}})
+    .sort((a,b)=>b.hit-a.hit||a.d-b.d).slice(0,5);
+  $("shops").innerHTML=rs.map((r,i)=>{const s=r.s,a=A(s);
+    return`<article class="place"><h3>${esc(s.name)}</h3>
+    <div class="meta">${esc(s.type)} · ${esc(a.district)} · ${esc(a.address)}${a.rating?` · 评分 ${esc(a.rating)}`:""}${a.cost?` · 人均 ${esc(Math.round(a.cost))} 元`:""}</div>
+    ${a.open?`<div class="meta">营业时间（高德）：${esc(a.open)}</div>`:""}
+    <div class="row meta">线索：${esc(s.note)}（未到店确认）　适合：${esc(s.scene.join("、"))}</div>
+    <div class="row" id="ns${i}"></div></article>`}).join("");
+  rs.forEach((r,i)=>nearestStory(r.s,$("ns"+i)))}
+
+async function run(){
+  const t=$("q").value.trim();if(!t)return;
+  $("go").disabled=true;$("go").textContent="理解中…";
+  try{const r=await (await fetch("/api/parse",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({text:t})})).json();
+    intent=r.intent;$("by").textContent=r.by==="llm"?"由大模型解析成数值，排序用固定公式。":"大模型暂不可用，已用关键词规则解析。"}
+  catch(e){alert("服务暂时不可用，请稍后再试");$("go").disabled=false;$("go").textContent="找地方";return}
+  $("res").hidden=false;initMap();render();$("res").scrollIntoView({behavior:"smooth"});
+  $("go").disabled=false;$("go").textContent="找地方"}
+
+function initMap(){if(map){setTimeout(()=>map.invalidateSize(),50);return}
+  map=L.map("map",{zoomControl:true}).setView([me.lat,me.lng],13);
+  L.tileLayer("https://webrd0{s}.is.autonavi.com/appmaptile?lang=zh_cn&size=1&scale=1&style=8&x={x}&y={y}&z={z}",{subdomains:"1234",maxZoom:18,attribution:"© 高德地图"}).addTo(map);
+  isoLayer=L.layerGroup().addTo(map);layer=L.layerGroup().addTo(map);
+  meMarker=L.marker([me.lat,me.lng],{icon:L.divIcon({className:"",html:'<div class="me"></div>',iconSize:[14,14]})}).addTo(map);
+  map.on("click",e=>{me={lng:e.latlng.lng,lat:e.latlng.lat,name:"地图上选的点（模拟）"};render()})}
+
+document.querySelectorAll(".ex").forEach(b=>b.onclick=()=>{$("q").value=b.dataset.t;$("q").focus()});
+$("go").onclick=run;
+["lively","photo","story"].forEach(k=>$("s_"+k).oninput=e=>{intent[k]=+e.target.value;render()});
+$("useGps").onclick=()=>{if(!navigator.geolocation)return alert("此浏览器不支持定位");
+  navigator.geolocation.getCurrentPosition(pos=>{const g=wgs2gcj(pos.coords.longitude,pos.coords.latitude);
+    if(g.lat<43.5||g.lat>44.3||g.lng<125||g.lng>125.8)alert("你好像不在长春，已按你的位置计算，距离可能很远；也可以在地图上点一个点模拟。");
+    me={...g,name:"当前位置"};render()},()=>alert("没有拿到定位，请在地图上点一个点模拟"),{timeout:8000})};
+$("isoBtn").onclick=()=>{wantIso=!wantIso;$("isoBtn").textContent=wantIso?"隐藏步行 15 分钟范围":"看步行 15 分钟范围";if(intent)render()};
+$("addrGo").onclick=async()=>{const a=$("addr").value.trim();if(!a)return;
+  const r=await (await fetch("/api/geo?address="+encodeURIComponent(a))).json();
+  if(!r.ok)return alert("没找到这个地址，换个更具体的说法，或在地图上点一个点");
+  me={lng:r.lng,lat:r.lat,name:`${a}（千舆地理编码）`};if(intent)render()};
+fetch("/api/places").then(r=>r.json()).then(d=>PLACES=d);
+fetch("/api/shops").then(r=>r.json()).then(d=>SHOPS=d);
+</script>
+</body>
+</html>
